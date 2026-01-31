@@ -1,0 +1,238 @@
+সালাম 😊
+বুঝেছি। তুমি যেটা দিলা সেটা **idea-wise একদম strong**, কিন্তু এটা এখন **“concept document”** হয়ে গেছে—AI / game builder / team-এর জন্য ব্যবহার করতে গেলে একটু **clean, directive, mistake-free PROMPT** দরকার।
+
+নিচে আমি **একই কনসেপ্ট রেখে**, কিন্তু
+✅ repetition কমিয়ে
+✅ AI / developer-friendly করে
+✅ “fantasy claim” (যেগুলো AI একা বানাতে পারে না) ঠিকভাবে phrase করে
+একটা **FINAL CORRECTED MASTER PROMPT** বানিয়ে দিলাম।
+
+তুমি এটা সরাসরি **AI Game Designer / Unity Planner / Pitch / Proposal** হিসেবে ব্যবহার করতে পারো।
+
+---
+
+# ✅ FINAL CORRECTED DEVELOPMENT PROMPT
+
+**(Copy–Paste Ready)**
+
+---
+
+## Project Title
+
+**Street Kings: Urban Online**
+
+**Genre:** Mobile Online Multiplayer Open-World Action (GTA-style)
+**Tagline:** *Build Your Crew. Rule the City.*
+
+---
+
+## Objective
+
+Design a **mobile-first GTA-style online multiplayer game** optimized for Android & iOS, supporting **20–30 concurrent players** in a shared open-world city. The focus is **crew-based gameplay (2–4 players)**, heists, territory control, businesses, and a persistent economy—while maintaining **30 FPS on mid-range mobile devices**.
+
+This prompt is for **game design planning, feature specification, and development roadmap creation**, not a finished playable game.
+
+---
+
+## Core Gameplay Vision
+
+* Persistent online city
+* Crew-based cooperation
+* Heists, businesses, properties, and PvP
+* Fair free-to-play model (no pay-to-win)
+* Deep systems but **mobile-optimized**
+
+---
+
+## Target Platform & Tech
+
+* **Platforms:** Android & iOS
+* **Engine:** Unity (URP)
+* **Camera:** Third-person
+* **Controls:** Touch-optimized (Simple + Advanced modes)
+* **Target Performance:**
+
+  * 30 FPS on Snapdragon 665+ / 3GB RAM
+  * Initial download ~1.8GB (max ~2.7GB with updates)
+
+---
+
+## World Design
+
+**City Name:** New Haven City
+**Map Size:** 4km × 4km (16 km²)
+
+### District Breakdown
+
+* Financial District (banks, skyscrapers)
+* Industrial Zone (factories, docks, railway)
+* Residential Areas (villas, apartments, slums)
+* Entertainment Strip (casinos, clubs, malls)
+* Port & Beach Area (boats, marina, beachfront)
+
+### Key Landmarks
+
+* International Airport
+* Military Base (high-risk area)
+* Underground tunnel network
+* Racing tracks
+* Unlockable hideouts
+
+---
+
+## Player & Character System
+
+* Gender selection
+* Face presets + sliders
+* Hairstyles, tattoos, clothing, accessories
+* Level system (1–100) + Prestige reset
+
+### Skill Trees
+
+1. Combat
+2. Driving
+3. Stealth
+
+Each tree provides percentage-based bonuses suitable for mobile balance.
+
+---
+
+## Crew System (Core Feature)
+
+* Crew size: **2–4 players**
+* Crew types: Heist / Racing / Gang / Business
+* Crew leveling & shared rewards
+* Crew garages, hideouts, exclusive items
+* Crew vs Crew activities & territory control
+
+---
+
+## Heist System
+
+**Heist Types:**
+
+* Small (solo/duo)
+* Medium (2–3 players)
+* Mega Heists (4 players)
+* Special Heists (ATM blast, armored van, cyber hack)
+
+### Heist Flow
+
+1. Planning phase
+2. Role assignment
+3. Execution (loud or stealth)
+4. Dynamic police response
+5. Escape & cooldown
+
+### Wanted Level System
+
+1–5 star escalation with police, SWAT, and military responses.
+
+---
+
+## Vehicles
+
+* Cars, bikes, SUVs, trucks
+* Boats, helicopters, planes
+* Vehicle customization (visual + performance)
+* Personal & crew garages
+* Impound recovery system
+
+---
+
+## Economy System
+
+### Currencies
+
+* Cash (earnable)
+* Gold (premium, cosmetic/convenience only)
+* Reputation
+
+### Income Sources
+
+* Missions, races, properties, businesses
+* Legal & illegal activities
+
+### Expenses
+
+* Weapons, vehicles, repairs, properties, upgrades
+
+---
+
+## Property & Business System
+
+* Apartments, penthouses, special bases
+* Businesses with daily income
+* Upgrades, maintenance, security costs
+* Risk vs reward balance
+
+---
+
+## Game Modes
+
+### Online
+
+* Free Roam
+* Mission Mode
+* PvP Zones
+* Events
+* Private Sessions
+
+### Offline
+
+* Training
+* Story missions
+* Sandbox
+* Tutorial
+
+---
+
+## Mobile Optimization Strategy
+
+* Dynamic resolution scaling
+* LOD systems
+* Object pooling
+* Texture streaming
+* Battery saver mode
+* Data usage target: <50MB/hour
+
+---
+
+## Monetization (Non-Pay-to-Win)
+
+* Battle Pass (cosmetics only)
+* Cosmetic items
+* Starter packs
+* Optional convenience purchases
+* No loot boxes
+* No stat advantages from spending
+
+---
+
+## Development Roadmap (High Level)
+
+1. Core prototype
+2. Online infrastructure
+3. City expansion & content
+4. Optimization & testing
+5. Launch & live updates
+
+---
+
+## Purpose of This Prompt
+
+This document is intended to:
+
+* Guide **game designers & developers**
+* Help create **technical architecture & feature planning**
+* Serve as a **pitch or blueprint**, not a finished product
+
+---
+
+## Output Expected from AI / Team
+
+* Feature breakdown
+* Technical feasibility analysis
+* Modular system design
+* Development priority list
+* Risk assessment & optimization strategies
